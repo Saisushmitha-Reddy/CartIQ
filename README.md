@@ -448,8 +448,12 @@ cartiq/
 
 ## About the Author
 
-**Potha Yekula** — Digital APM | M.S. MIS, University of Florida (GPA 3.52, Dec 2025)
+**Sai Sushmitha Ancha** — Product Manager | M.S. Information Systems, University of Florida (GPA 3.3, Dec 2025)
 
-3+ years in agile product development across marketplace (Flipkart, 400M+ users, $2.3B+ GMV), growth (Berymo), and founder (Game Grab) contexts. Analytically savvy with SQL, Python, Amplitude, and Mixpanel. Communicates with effectiveness and empathy.
+Product Manager with 3+ years of experience owning Agile product delivery across enterprise and consumer-facing digital products — from discovery and user research through sprint execution and launch. Track record of translating complex customer problems into measurable outcomes; bridges technical depth with business acumen through hands-on experience with REST APIs, system integrations, and AI-accelerated workflows.
 
-[LinkedIn](#) · [GitHub](#) · [Medium](#) · potha1308@gmail.com
+**Technical toolkit:** SQL · Python · Power BI · Tableau · REST APIs · Jira · Figma · Amplitude · Mixpanel · Notion AI · Claude Code · Cursor · React · FastAPI · AWS
+
+**Certifications:** Google Data Analytics Professional Certificate (2025) · Pendo AI Product Management Certificate (2026)
+
+[LinkedIn](https://linkedin.com/in/saisushmitha) · [GitHub](https://github.com/Saisushmitha-Reddy) · [Portfolio](https://lead-single-34c.notion.site/Sushmitha-s-portfolio-8870411a6f1f8324a979019b9de8bd2e) · sushmi.it25@gmail.com · Orlando, FL
